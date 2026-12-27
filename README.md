@@ -17,7 +17,7 @@ I enjoy building predictive models, analyzing complex longitudinal data, and tur
 
 ### 📫 How to reach me:
 - **Email:** n0236263p@students.nust.ac.zw
-- **LinkedIn:** https://linkedin.com(https://linkedin.com)
+- **LinkedIn:** https:// + www.linkedin.com/in/berven-zhakata-ba1a5b35a
 - **Personal_Email:** zhakataberven@gmail.com
 
 ---
